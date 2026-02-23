@@ -1,0 +1,53 @@
+# Data files
+*.csv
+*.json
+
+# Spark / Hadoop
+spark-warehouse/
+derby.log
+metastore_db/
+.spark-events/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+
+# Scala / SBT
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.bloop/
+
+# Java
+*.class
+*.jar
+*.war
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Checkpoints
+checkpoints/
